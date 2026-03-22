@@ -1,0 +1,29 @@
+=== TEST RESULTS – MobileViT XX-Small ===
+
+=== Overall Metrics (mean ± std, bootstrap) ===
+Accuracy          : 0.9996 ± 0.0004
+Balanced Accuracy : 0.9996 ± 0.0004
+MCC               : 0.9994 ± 0.0005
+F1-score (Macro)  : 0.9996 ± 0.0004
+
+=== Inference Performance ===
+Time/sample       : 1.5466 ± 0.6715 ms
+Throughput        : 646.60 samples/s
+
+=== Classification Report (point estimate) ===
+              precision    recall  f1-score   support
+
+    Difetto1     1.0000    1.0000    1.0000       765
+    Difetto2     0.9984    1.0000    0.9992       632
+    Difetto4     1.0000    1.0000    1.0000       446
+   NoDifetto     1.0000    0.9983    0.9992       600
+
+    accuracy                         0.9996      2443
+   macro avg     0.9996    0.9996    0.9996      2443
+weighted avg     0.9996    0.9996    0.9996      2443
+
+=== Confusion Matrix ===
+[[765   0   0   0]
+ [  0 632   0   0]
+ [  0   0 446   0]
+ [  0   1   0 599]]
